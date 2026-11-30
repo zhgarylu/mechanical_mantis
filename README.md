@@ -49,6 +49,6 @@ python3 -m http.server 8000 --bind 127.0.0.1
 | 空格 / H | 播放暂停 / 隐藏界面，方便直接录屏 |
 | 🔇 配乐 | 打开程序生成的背景音乐与爆炸音效 |
 
-入口文件是 `paper-starcraft/index.html`，本地运行方式同上，打开 `http://127.0.0.1:8000/paper-starcraft/`。需要支持 WebGL 2 的浏览器，并保持联网以加载 Three.js。
+入口文件是 `paper-starcraft/index.html`，本地运行方式同上，打开 `http://127.0.0.1:8000/paper-starcraft/`。需要支持 WebGL 2 的浏览器。Three.js r164.1（MIT）已随页面放在 `paper-starcraft/vendor/three/`，无需联网加载。
 
 致敬星际争霸的同人作品，与暴雪娱乐无关。
